@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+*.spec
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.egg-info/
+_gui_*.xlsx
+test_out.xlsx
